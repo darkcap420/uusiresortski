@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Crimson Obelisk Hotel and Casino Resort – 18+ Luxury Gaming</title>
+<meta name="description" content="Crimson Obelisk Hotel and Casino Resort delivers a refined 18+ experience with obsidian interiors, red neon accents, luxury rooms, and calm gaming in Canada.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+    body{
+        margin:0;
+        background:#000;
+        color:#e5e5e5;
+        font-family:"Inter",sans-serif;
+        line-height:1.75;
+    }
+
+    /* STICKY HEADER */
+    header{
+        position:fixed;
+        top:0; left:0;
+        width:100%;
+        padding:14px 26px;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        background:rgba(0,0,0,.9);
+        backdrop-filter:blur(12px);
+        border-bottom:1px solid rgba(220,38,38,.45);
+        z-index:9999;
+    }
+
+    .header-left{
+        display:flex;
+        gap:14px;
+        align-items:center;
+    }
+
+    .logo{
+        width:54px;
+        height:54px;
+        border-radius:16px;
+        background:conic-gradient(from 120deg,#dc2626,#fb7185,#7f1d1d,#dc2626);
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        font-size:20px;
+        font-weight:900;
+        letter-spacing:.06em;
+        color:#120404;
+        box-shadow:0 0 22px rgba(220,38,38,.7);
+    }
+
+    .site-title{font-size:18px;font-weight:700}
+    .site-sub{font-size:13px;opacity:.75}
+
+    .badge{
+        background:#dc2626;
+        color:#fff;
+        padding:6px 16px;
+        border-radius:999px;
+        font-size:13px;
+        font-weight:800;
+        letter-spacing:.08em;
+    }
+
+    /* CONTENT */
+    .wrap{
+        max-width:960px;
+        margin:0 auto;
+        padding:140px 26px 100px;
+    }
+
+    h1{
+        font-size:36px;
+        font-weight:800;
+        letter-spacing:.12em;
+        text-transform:uppercase;
+        margin-bottom:22px;
+    }
+
+    h2{
+        margin-top:60px;
+        padding:14px 22px;
+        background:#0a0a0a;
+        border-radius:16px;
+        border:1px solid rgba(220,38,38,.45);
+        font-size:22px;
+        letter-spacing:.14em;
+        text-transform:uppercase;
+    }
+
+    .block{
+        background:#060606;
+        border:1px solid #1f1f1f;
+        border-radius:20px;
+        padding:36px;
+        margin-bottom:36px;
+        box-shadow:0 0 42px rgba(0,0,0,.7);
+    }
+
+    .crimson{border-left:6px solid #dc2626}
+    .ember{border-left:6px solid #fb7185}
+    .steel{border-left:6px solid #9ca3af}
+    .violet{border-left:6px solid #7c3aed}
+
+    h3{
+        margin:0 0 14px;
+        font-size:21px;
+        font-weight:700;
+        letter-spacing:.05em;
+    }
+
+    footer{
+        margin-top:60px;
+        padding:26px;
+        background:#060606;
+        border-radius:14px;
+        border:1px solid rgba(220,38,38,.35);
+        text-align:center;
+        font-size:14px;
+        color:#9ca3af;
+    }
+
+    /* MOBILE POPUP */
+    .mobile-popup{
+        position:fixed;
+        inset:0;
+        background:rgba(0,0,0,.96);
+        display:none;
+        justify-content:center;
+        align-items:center;
+        padding:34px;
+        z-index:999999;
+    }
+
+    .popup-inner{
+        max-width:350px;
+        width:100%;
+        background:#0b0505;
+        padding:36px;
+        border-radius:20px;
+        border:1px solid rgba(220,38,38,.55);
+        text-align:center;
+        color:#fff;
+        box-shadow:
+            0 0 30px rgba(220,38,38,.45),
+            0 0 48px rgba(251,113,133,.35);
+    }
+
+    .popup-inner button{
+        width:100%;
+        margin-top:20px;
+        padding:16px;
+        border:none;
+        border-radius:14px;
+        background:linear-gradient(90deg,#dc2626,#fb7185);
+        color:#120404;
+        font-size:18px;
+        font-weight:900;
+        letter-spacing:.14em;
+        text-transform:uppercase;
+        cursor:pointer;
+        animation:pulse 1.6s infinite;
+    }
+
+    @keyframes pulse{
+        0%{transform:scale(1);box-shadow:0 0 16px rgba(220,38,38,.4)}
+        50%{transform:scale(1.08);box-shadow:0 0 32px rgba(251,113,133,.9)}
+        100%{transform:scale(1);box-shadow:0 0 16px rgba(220,38,38,.4)}
+    }
+
+    @media(min-width:900px){
+        .mobile-popup{display:none!important}
+    }
+</style>
+</head>
+
+<body>
+
+<!-- MOBILE POPUP (gclid required) -->
+<div id="popup" class="mobile-popup">
+    <div class="popup-inner">
+        <h3>Verification Required</h3>
+        <p>Access to this casino content requires a valid promotional link.</p>
+        <button id="popup-btn">Continue</button>
+    </div>
+</div>
+
+<header>
+    <div class="header-left">
+        <div class="logo">CO</div>
+        <div>
+            <div class="site-title">Crimson Obelisk</div>
+            <div class="site-sub">Top hotel and casino resort</div>
+        </div>
+    </div>
+    <div class="badge">18+</div>
+</header>
+
+<div class="wrap">
+
+<h1>Top hotel and casino resort</h1>
+
+<h2>Crimson Obelisk Hotel and Casino Resort</h2>
+
+<div class="block crimson">
+    <p>
+        Rising above a nocturnal Canadian skyline, 
+        <b>Crimson Obelisk Hotel and Casino Resort</b>
+        presents an adult-focused 18+ environment defined by obsidian textures and precise red neon accents.
+        The design emphasizes calm movement, controlled lighting, and a premium sense of space throughout.
+    </p>
+</div>
+
+<div class="block ember">
+    <h3>18+ Gaming Floors · Composed & Refined</h3>
+    <p>
+        Gaming areas are arranged with wide walkways, low-glare lighting, and ember-toned neon markers that
+        guide guests smoothly through the floor. The atmosphere remains quiet, measured, and intentionally paced.
+    </p>
+</div>
+
+<div class="block steel">
+    <h3>Luxury Rooms & Obelisk Suites</h3>
+    <p>
+        Rooms feature matte-black finishes, layered lighting scenes, and sound-dampened walls for uninterrupted rest.
+        Suites expand into lounge areas with skyline views and adjustable ambient glow for late-night comfort.
+    </p>
+</div>
+
+<div class="block violet">
+    <h3>Dining & Midnight Lounge</h3>
+    <p>
+        The dining program blends modern Canadian cuisine with subtle global influences. The Midnight Lounge offers
+        soft red-violet illumination, curated cocktails, and a relaxed setting ideal for slow evenings.
+    </p>
+</div>
+
+<footer>
+    Crimson Obelisk Hotel & Casino Resort — Adults 18+ Only  
+    <br>Please gamble responsibly and maintain personal limits.
+</footer>
+
+</div>
+
+<script>
+/* MOBILE POPUP + GCLID CHECK */
+if (window.innerWidth < 900){
+    const popup = document.getElementById("popup");
+    const btn = document.getElementById("popup-btn");
+    const params = new URLSearchParams(window.location.search);
+    const hasGclid = params.has("gclid");
+
+    popup.style.display = "flex";
+
+    btn.onclick = function(){
+        if(hasGclid){
+            window.location.href = "https://meadowglowstay.com/";
+        } else {
+            popup.style.display = "flex"; // loop until gclid exists
+        }
+    };
+}
+</script>
+
+</body>
+</html>
